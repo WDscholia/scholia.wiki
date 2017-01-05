@@ -1,3 +1,27 @@
+## Tex bibliography 
+
+```
+cat > hellocitation.tex <<EOF
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\title{Hello, Citation}
+\author{Finn Årup Nielsen}
+\begin{document}
+\maketitle
+Hello, Citation \cite{Q21133507}.
+\bibliographystyle{unsrt}
+\bibliography{hellocitation}
+\end{document}
+EOF
+
+pdflatex hellocitation.tex
+python -m scholia.tex write-bib-from-aux hellocitation.aux
+bibtex hellocitation
+pdflatex hellocitation.tex
+pdflatex hellocitation.tex
+``` 
+
+
 
 ## Updates for wmflabs
 
