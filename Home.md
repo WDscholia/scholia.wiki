@@ -8,7 +8,8 @@ cat > hellocitation.tex <<EOF
 \author{Finn Årup Nielsen}
 \begin{document}
 \maketitle
-Hello, Citation \cite{Q21133507}.
+Hello, Citation \cite{Q21133507},
+and \cite{10.1186/s13321-016-0161-3}.
 \bibliographystyle{unsrt}
 \bibliography{hellocitation}
 \end{document}
