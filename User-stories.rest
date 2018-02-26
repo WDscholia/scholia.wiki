@@ -4,3 +4,5 @@ User stories
 **As a university administrator, I want to compare scientometrics of my university with another university so that I can get an overview of my university's relative performance for reporting.**
 
 Scholia has means to compare several universities on the same page, e.g., the URL https://tools.wmflabs.org/scholia/organizations/Q1269766,Q193196 shows the Technical University of Denmark together with University College London.
+
+**As a researcher, I want to know which organizations are near a specific location and which work with a specific topic, e.g., Wikipedia researcher near or in Tübingen or machine learning researcher in or around Copenhagen.**
