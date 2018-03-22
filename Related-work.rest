@@ -1,0 +1,9 @@
+Related work
+============
+
+JournalMap
+----------
+JournalMap at https://journalmap.org/ is a webservice combining scientific articles and geographical information systems (GIS). It associates a scientific article with a geographical coordinate and displays that on a Leaflet-powered zoomable map.
+As of March 2018 they claim to have over 30,000 articles. Data is licensed under CC BY-NC-SA and there is a REST API.
+
+Collections can display geocoordinates associated with sets of articles, see, e.g., "West Nile Virus" example at https://journalmap.org/journalmap/west-nile-virus.
