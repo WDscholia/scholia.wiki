@@ -1,6 +1,3 @@
-Related work
-============
-
 JournalMap
 ----------
 JournalMap at https://journalmap.org/ is a webservice combining scientific articles and geographical information systems (GIS). It associates a scientific article with a geographical coordinate and displays that on a Leaflet-powered zoomable map.
