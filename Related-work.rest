@@ -1,3 +1,9 @@
+Inventaire.io
+-------------
+Inventaire.io at https://inventaire.io is Scholia as a personal library management system (book inventory).
+It features user login.
+The project is run by Maxime Lathuilière et al.
+
 JournalMap
 ----------
 JournalMap at https://journalmap.org/ is a webservice combining scientific articles and geographical information systems (GIS). It associates a scientific article with a geographical coordinate and displays that on a Leaflet-powered zoomable map.
