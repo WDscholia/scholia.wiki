@@ -58,6 +58,12 @@ The Javascript file can be included by adding a line in your `commons.js` file, 
 // importScript( 'User:Fnielsen/scholia-link.js' );  // Said to be an old format
 mw.loader.load('//www.wikidata.org/w/index.php?title=User:Fnielsen/scholia-link.js&action=raw&ctype=text/javascript');
 ```
+
+## Status
+
+https://tools.wmflabs.org/?status
+
+
 ## Updates for wmflabs
 
 Login to login.tools.wmflabs.org
