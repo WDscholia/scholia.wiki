@@ -22,3 +22,10 @@ From `Geospatial Data and Scholia <https://tools.wmflabs.org/scholia/work/Q50813
 From Steven W. Webster's Twitter profile https://twitter.com/stevenwwebster/status/1028372789772865536
 
 Scholia has not currently this kind of feature, but it should be possible to formulate a query on the Wikidata Query Service.
+
+
+**As an author or a reviewer of a paper you want to ensure that the paper does not cite any retracted paper.**
+
+Scholia does not provide this service at the moment. With the Wikidata Query Service is it possible to make this kind of query, though the number of papers marked as retracted are far from complete. An example query: http://tinyurl.com/ybj2rw6a
+
+This idea was spawned from `Exorcise citations to the ‘living dead’ from the literature <https://www.nature.com/articles/d41586-018-05386-5>`_.
