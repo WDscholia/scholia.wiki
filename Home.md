@@ -63,6 +63,11 @@ mw.loader.load('//www.wikidata.org/w/index.php?title=User:Fnielsen/scholia-link.
 
 https://tools.wmflabs.org/?status
 
+## Weblog statistics
+
+```bash
+egrep "^\[pid:" uwsgi.log | grep -v "GET /scholia/static/" | grep -v "GET /scholia/images/" | grep -v "HEAD /scholia" | awk '{print $12 " " $13 " " $14 " " $15 " " $16 " " $18 }' > stats.txt
+```
 
 ## Updates for wmflabs
 
