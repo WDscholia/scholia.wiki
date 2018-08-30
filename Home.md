@@ -65,9 +65,36 @@ https://tools.wmflabs.org/?status
 
 ## Weblog statistics
 
+The following line takes a considerable time and should likely be submitted to the grid as per https://wikitech.wikimedia.org/wiki/Help:Toolforge/Rules - rather than run on the interactive prompt.
 ```bash
 egrep "^\[pid:" uwsgi.log | grep -v "GET /scholia/static/" | grep -v "GET /scholia/images/" | grep -v "HEAD /scholia" | awk '{print $12 " " $13 " " $14 " " $15 " " $16 " " $18 }' > stats.txt
 ```
+
+```python
+from dateutil.parser import parse
+import re
+import pandas as pd
+
+PATTERN = re.compile('\[(.*?)\] /scholia(?:/(.*?)/)?')
+
+filename = "stats.txt"
+data = []
+for line_no, line in enumerate(open(filename)):
+    try:
+        datetime_string, aspect = PATTERN.findall(line)[0]
+    except: 
+        continue
+    datetime = parse(datetime_string)
+    data.append((datetime, aspect, 1))
+    if not line_no % 10000:
+        print(line_no)
+
+df = pd.DataFrame(data, columns=['datetime', 'aspect', 'count'])
+yearmonth = [datetime.strftime('%Y-%m') for datetime in df['datetime']]
+df['yearmonth'] = yearmonth
+df.groupby('yearmonth').sum()
+```
+
 
 ## Updates for wmflabs
 
