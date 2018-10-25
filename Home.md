@@ -22,6 +22,15 @@ pdflatex hellocitation.tex
 pdflatex hellocitation.tex
 ``` 
 
+## Scraping
+
+Example with NIPS papers
+```
+python3 -m scholia.scrape.nips scrape-paper-urls-from-proceedings-url --output=nips2016.txt https://papers.nips.cc/book/advances-in-neural-information-processing-systems-28-2015
+cat nips2016.txt | head -10 | xargs -n 1  python -m scholia.scrape.nips paper-url-to-quickstatements
+```
+
+
 ## Scholia link
 
 You can get a Scholia link on the left panel in Wikidata if you have an account there. 
