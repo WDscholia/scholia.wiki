@@ -80,6 +80,7 @@ egrep "^\[pid:" uwsgi.log | grep -v "GET /scholia/static/" | grep -v "GET /schol
 ```
 
 ```python
+from __future__ import print_function
 from dateutil.parser import parse
 import re
 import pandas as pd
@@ -101,7 +102,7 @@ for line_no, line in enumerate(open(filename)):
 df = pd.DataFrame(data, columns=['datetime', 'aspect', 'count'])
 yearmonth = [datetime.strftime('%Y-%m') for datetime in df['datetime']]
 df['yearmonth'] = yearmonth
-df.groupby('yearmonth').sum()
+print(df.groupby('yearmonth').sum())
 ```
 
 
