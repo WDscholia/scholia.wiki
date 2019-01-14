@@ -102,7 +102,17 @@ for line_no, line in enumerate(open(filename)):
 df = pd.DataFrame(data, columns=['datetime', 'aspect', 'count'])
 yearmonth = [datetime.strftime('%Y-%m') for datetime in df['datetime']]
 df['yearmonth'] = yearmonth
+
 print(df.groupby('yearmonth').sum())
+
+aggregated = df.groupby('yearmonth').sum()
+from pylab import *
+
+aggregated.plot(grid=True, xticks=range(len(aggregated.index)), logy=True, linewidth=5)
+xlabel('Year month')
+title('Scholia page views')
+gca().set_xticklabels(aggregated.index, rotation = 45, ha="right")
+show()
 ```
 
 
