@@ -1,3 +1,7 @@
+## License
+
+Content in this wiki is available under the terms of the [CC0 1.0 Universal Public Domain Dedication (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/)
+
 ## Tex bibliography 
 
 ```
