@@ -126,6 +126,7 @@ Login to login.tools.wmflabs.org
 
 ```
 become scholia
+webservice --backend=kubernetes python shell
 source ~/www/python/venv/bin/activate
 cd ~/www/python/scholia ; git pull
 pip install -rrequirements.txt
