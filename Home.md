@@ -74,7 +74,8 @@ mw.loader.load('//www.wikidata.org/w/index.php?title=User:Fnielsen/scholia-link.
 
 ## Status
 
-https://tools.wmflabs.org/?status
+- https://tools.wmflabs.org/?status
+- https://wikitech.wikimedia.org/wiki/Nova_Resource:Tools.scholia/SAL
 
 ## Weblog statistics
 
