@@ -76,6 +76,8 @@ mw.loader.load('//www.wikidata.org/w/index.php?title=User:Fnielsen/scholia-link.
 
 - https://tools.wmflabs.org/?status
 - https://wikitech.wikimedia.org/wiki/Nova_Resource:Tools.scholia/SAL
+- https://tools.wmflabs.org/k8s-status/namespaces/tool-scholia/
+- https://grafana-labs.wikimedia.org/d/toolforge-k8s-namespace-resources/kubernetes-namespace-resources?orgId=1&var-namespace=tool-scholia&refresh=5m
 
 ## Weblog statistics
 
