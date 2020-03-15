@@ -133,6 +133,6 @@ source ~/www/python/venv/bin/activate
 cd ~/www/python/scholia ; git pull
 pip install -rrequirements.txt
 logout
-webservice --backend=kubernetes python3.7 restart
+webservice --backend=kubernetes -m 1Gi python3.7 restart
 tail -f ~/uwsgi.log  # look at web log
 ```
