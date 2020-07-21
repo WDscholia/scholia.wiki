@@ -3,19 +3,19 @@ User stories
 
 **As a university administrator, I want to compare scientometrics of my university with another university so that I can get an overview of my university's relative performance for reporting.**
 
-Scholia has means to compare several universities on the same page, e.g., the URL https://tools.wmflabs.org/scholia/organizations/Q1269766,Q193196 shows the Technical University of Denmark together with University College London.
+Scholia has means to compare several universities on the same page, e.g., the URL https://scholia.toolforge.org/organizations/Q1269766,Q193196 shows the Technical University of Denmark together with University College London.
 
 It is important to note the incompleteness of information in Wikidata, so Scholia will likely show far from the complete scientometrics of a university.
 
 **As a researcher, I want to know which organizations are near a specific location and which work with a specific topic, e.g., Wikipedia researchers near or in Tübingen or machine learning researchers in or around Copenhagen.**
 
-A subaspect of the "location" aspect can zoom in on a specific topic, e.g., Wikipedia researcher and Tübingen with https://tools.wmflabs.org/scholia/location/Q3806/topic/Q52 and machine learning and Copenhagen with https://tools.wmflabs.org/scholia/location/Q1748/topic/Q2539
+A subaspect of the "location" aspect can zoom in on a specific topic, e.g., Wikipedia researcher and Tübingen with https://scholia.toolforge.org/location/Q3806/topic/Q52 and machine learning and Copenhagen with https://scholia.toolforge.org/location/Q1748/topic/Q2539
 
 **You are to review research applications from Finland about machine learning and related research fields. You are based outside Finland and would like to get  an  overview  of  Finnish  researchers  and  research  organizations  in  that research area, their works as well as their collaboration and citation patterns.**
 
-Scholia can present an overview of Finnish machine learning with the country–topic  subaspect  at https://tools.wmflabs.org/scholia/country/Q33/topic/Q2539 . The current page shows a list with e.g., Aapo Hyvärinen and Erkki Oja. 
+Scholia can present an overview of Finnish machine learning with the country–topic  subaspect  at https://scholia.toolforge.org/country/Q33/topic/Q2539 . The current page shows a list with e.g., Aapo Hyvärinen and Erkki Oja. 
 
-From `Geospatial Data and Scholia <https://tools.wmflabs.org/scholia/work/Q50813856>`_
+From `Geospatial Data and Scholia <https://scholia.toolforge.org/work/Q50813856>`_
 
 **You need to provide names of co-authors from the past five years for every author of a submitted manuscript as well as each author's dissertation chair.**
 
