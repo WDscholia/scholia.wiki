@@ -55,7 +55,7 @@ A Javascript file, say `User:Fnielsen/scholia-link.js`, may be setup:
 	
 	function init() 
 	{
-        $('#p-tb').find('ul').append('<li><a href="https://tools.wmflabs.org/scholia/' + entityID + '">Scholia</a></li>')
+        $('#p-tb').find('ul').append('<li><a href="https://scholia.toolforge.org/' + entityID + '">Scholia</a></li>')
 	}	
 		
 		
