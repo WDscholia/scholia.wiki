@@ -130,7 +130,7 @@ Login: ```ssh <unix shell username>@login.toolforge.org```
 
 ```
 become scholia
-webservice --backend=kubernetes python3.9 shell
+webservice --backend=kubernetes python3.7 shell
 source ~/www/python/venv/bin/activate
 cd ~/www/python/scholia ; git pull
 pip install -rrequirements.txt
