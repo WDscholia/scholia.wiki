@@ -33,3 +33,5 @@ This idea was spawned from `Exorcise citations to the ‘living dead’ from the
 **As a research I want to make a research visit at a specific foreign organization and want to know which researchers in that organization are doing research in my area.**
 
 Scholia does not show this at the moment. This could be a author-organization aspect where panels show authors at the organization most related to the query author.
+
+An author-organization aspect is implemented in Synia: https://synia.toolforge.org/#author/Q20980928/organization/Q49108
