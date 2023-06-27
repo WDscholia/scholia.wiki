@@ -29,3 +29,7 @@ Scholia has not currently this kind of feature, but it should be possible to for
 Scholia does not provide this service at the moment. With the Wikidata Query Service is it possible to make this kind of query, though the number of papers marked as retracted are far from complete. An example query: http://tinyurl.com/ybj2rw6a
 
 This idea was spawned from `Exorcise citations to the ‘living dead’ from the literature <https://www.nature.com/articles/d41586-018-05386-5>`_.
+
+** As a research I want to make a research visit at a specific foreign organization and want to know which researchers in that organization are doing research in my area. **
+
+Scholia does not show this at the moment. This could be a author-organization aspect where panels show authors at the organization most related to the query author.
