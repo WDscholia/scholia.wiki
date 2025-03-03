@@ -138,3 +138,11 @@ logout
 webservice --backend=kubernetes -m 1G python3.9 restart
 tail -f ~/uwsgi.log  # look at web log
 ```
+
+## Rebooting web server 
+Sometimes the Web application at https://scholia.toolforge.org/ experience problems. It might be temporary. A few times the server might require a reboot
+```
+ssh <unix shell username>@login.toolforge.org
+become scholia
+webservice --backend=kubernetes -m 1G python3.9 restart
+```
