@@ -47,3 +47,7 @@ If the paper is already entered in Wikidata (e.g., as a preprint), the there is 
 **As a researcher, I would like to follow a specific topic and each day get a summary of each paper new published by email**
 
 Scholia does not currently send out emails and it cannot summarize papers. In Scholia, there are list of recently published papers for a specific topic, see, e.g., https://scholia.toolforge.org/topic/Q2013#recently-published-works which displays new papers on the topic of Wikidata. There is also an RSS feed for the information https://scholia.toolforge.org/topic/Q2013/latest-works/rss
+
+** As a researcher, with a recently rejected paper to a conference, I want to find another conference to submit the paper to**
+
+Scholia has no direct panel for this, but examining upcoming deadlines at https://scholia.toolforge.org/event/#upcoming-deadlines and also examining the "Related based on people", see, e.g., https://scholia.toolforge.org/event/Q124727137#related-events-people it might be possible to find an appropriate conference
