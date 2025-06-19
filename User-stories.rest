@@ -60,4 +60,4 @@ Scholia has no direct panel or service for this task. If the paper is already in
 
 Scholia has no direct panel for this. "Citing authors" panel in author aspect (of the supervisor) main to some extent work as an list of inspiration for this.
 
-Synia has panels with "related researchers" where the query is broader, see, e.g., https://synia.toolforge.org/#author/Q20895241/author
+Synia has panels with "related researchers" where the query is broader, see, e.g., https://synia.toolforge.org/#author/Q20895241/author Such a panel does not incorporate restriction about, e.g., visa restrictions, collaboration style, student desires (for, e.g., countries and institutions), etc.
