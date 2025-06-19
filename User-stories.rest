@@ -52,6 +52,10 @@ Scholia does not currently send out emails and it cannot summarize papers. In Sc
 
 Scholia has no direct panel for this, but examining upcoming deadlines at https://scholia.toolforge.org/event/#upcoming-deadlines and also examining the "Related based on people", see, e.g., https://scholia.toolforge.org/event/Q124727137#related-events-people it might be possible to find an appropriate conference
 
-**As a journal editor I would like to find a suitable reviewer to a submitted paper.**
+**As a journal editor, I would like to find a suitable reviewer to a submitted paper.**
 
-Scholia has no direct panel or service for this task. If the paper is already in Wikidata (e.g., via a reprint) with reference, then "Authors of cited work", e.g., https://scholia.toolforge.org/work/Q130361570#cited-work-authors, may be a good place to start. Author and co-authors should be filtered.
+Scholia has no direct panel or service for this task. If the paper is already in Wikidata (e.g., via a preprint) with reference, then "Authors of cited work", e.g., https://scholia.toolforge.org/work/Q130361570#cited-work-authors, may be a good place to start. Author and co-authors should be filtered.
+
+**As a PhD supervisor, I want to find a suitable researcher for my student's external stay.**
+
+Scholia has no direct panel for this. "Citing authors" panel in author aspect (of the supervisor) main to some extent work as an list of inspiration for this.
