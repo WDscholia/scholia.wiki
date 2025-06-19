@@ -59,3 +59,5 @@ Scholia has no direct panel or service for this task. If the paper is already in
 **As a PhD supervisor, I want to find a suitable researcher for my student's external stay.**
 
 Scholia has no direct panel for this. "Citing authors" panel in author aspect (of the supervisor) main to some extent work as an list of inspiration for this.
+
+Synia has panels with "related researchers" where the query is broader, see, e.g., https://synia.toolforge.org/#author/Q20895241/author
