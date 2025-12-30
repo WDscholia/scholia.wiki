@@ -11,5 +11,27 @@ aspect will be suggested. Because the Python code does not use a SPARQL query bu
 ```sparql
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 PREFIX wd: <http://www.wikidata.org/entity/>
-SELECT * WHERE { ?item wdt:P31 wd:Q5 . }
+SELECT DISTINCT ?item WHERE { ?item wdt:P31 wd:Q5 . }
+```
+
+## Clinical trial
+
+```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE { ?item wdt:P31 wd:Q30612 . }
+```
+
+## Series
+
+```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q277759 . }
+  UNION
+  { ?item wdt:P31 wd:Q2217301 . }
+  UNION
+  { ?item wdt:P31 wd:Q27785883 . }
+}
 ```
