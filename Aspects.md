@@ -1,6 +1,8 @@
 Scholia displays content using various aspects, like `author`, `work`, `venue`, and multiple specific `topic` pages like `chemical`.
 The `views.py` script has a `classes_to_aspect()` method that will suggest the default aspect to use for that item.
 
+The below lists can be extended by limiting them to a minimal number of wiki sitelinks by adding ```?item wikibase:sitelinks ?sitelinks .```.
+
 # Default aspects for items
 
 The following SPARQL queries can be used to get a list of Wikidata items where we have a fair chance that that
