@@ -1,0 +1,15 @@
+Scholia displays content using various aspects, like `author`, `work`, `venue`, and multiple specific `topic` pages like `chemical`.
+The `views.py` script has a `classes_to_aspect()` method that will suggest the default aspect to use for that item.
+
+# Default aspects for items
+
+The following SPARQL queries can be used to get a list of Wikidata items where we have a fair chance that that
+aspect will be suggested. Because the Python code does not use a SPARQL query but a decision tree, it is not a 1-to-1 match.
+
+## Author
+
+```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT * WHERE { ?item wdt:P31 wd:Q5 . }
+```
