@@ -35,3 +35,20 @@ SELECT DISTINCT ?item WHERE {
   { ?item wdt:P31 wd:Q27785883 . }
 }
 ```
+
+## Venue
+
+```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q41298 . }
+  UNION
+  { ?item wdt:P31 wd:Q737498 . }
+  UNION
+  { ?item wdt:P31 wd:Q5633421 . }
+  UNION
+  { ?item wdt:P31 wd:Q1143604 . }
+}
+```
