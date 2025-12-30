@@ -89,3 +89,110 @@ SELECT DISTINCT ?item WHERE {
   { ?item wdt:P31 wd:Q8054 . }
 }
 ```
+
+## Project
+
+```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q170584 . }
+  UNION
+  { ?item wdt:P31 wd:Q1298668 . }
+}
+```
+
+
+## Gene
+
+```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q7187 . }
+}
+```
+
+## Work
+
+```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q571 . } UNION
+  { ?item wdt:P31 wd:Q49848 . } UNION
+  { ?item wdt:P31 wd:Q187685 . } UNION
+  { ?item wdt:P31 wd:Q191067 . } UNION
+  { ?item wdt:P31 wd:Q815382 . } UNION
+  { ?item wdt:P31 wd:Q871232 . } UNION
+  { ?item wdt:P31 wd:Q253623 . } UNION
+  { ?item wdt:P31 wd:Q580922 . } UNION
+  { ?item wdt:P31 wd:Q685935 . } UNION
+  { ?item wdt:P31 wd:Q947859  . } UNION
+  { ?item wdt:P31 wd:Q1266946 . } UNION
+  { ?item wdt:P31 wd:Q1778788 . } UNION
+  { ?item wdt:P31 wd:Q1907875 . } UNION
+  { ?item wdt:P31 wd:Q1980247 . } UNION
+  { ?item wdt:P31 wd:Q3331189 . } UNION
+  { ?item wdt:P31 wd:Q4119870 . } UNION
+  { ?item wdt:P31 wd:Q5707594 . } UNION
+  { ?item wdt:P31 wd:Q10870555 . } UNION
+  { ?item wdt:P31 wd:Q10885494 . } UNION
+  { ?item wdt:P31 wd:Q13442814 . } UNION
+  { ?item wdt:P31 wd:Q7318358 . } UNION
+  { ?item wdt:P31 wd:Q15621286 . } UNION
+  { ?item wdt:P31 wd:Q17928402 . } UNION
+  { ?item wdt:P31 wd:Q21481766 . } UNION
+  { ?item wdt:P31 wd:Q23927052 . } UNION
+  { ?item wdt:P31 wd:Q30070590 . } UNION
+  { ?item wdt:P31 wd:Q43305660 . } UNION
+  { ?item wdt:P31 wd:Q45182324 . } UNION
+  { ?item wdt:P31 wd:Q47461344 . } UNION
+  { ?item wdt:P31 wd:Q54670950 . } UNION
+  { ?item wdt:P31 wd:Q56119332 . } UNION
+  { ?item wdt:P31 wd:Q58632367 . } UNION
+  { ?item wdt:P31 wd:Q64548048 . } UNION
+  { ?item wdt:P31 wd:Q110716513 . }
+
+}
+```
+
+## 
+
+```sparql
+```
+
+## 
+
+```sparql
+```
+
+## 
+
+```sparql
+```
+
+## 
+
+```sparql
+```
+
+## 
+
+```sparql
+```
+
+## 
+
+```sparql
+```
+
+## 
+
+```sparql
+```
+
+## 
+
+```sparql
+```
