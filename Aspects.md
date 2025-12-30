@@ -208,6 +208,14 @@ SELECT DISTINCT ?item WHERE {
 ## Event series
 
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q15275719 . } UNION
+  { ?item wdt:P31 wd:Q15900647 . } UNION
+  { ?item wdt:P31 wd:Q47258130 . } UNION
+  { ?item wdt:P31 wd:Q47459256 . }
+}
 ```
 
 ## Event
