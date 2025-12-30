@@ -43,7 +43,6 @@ SELECT DISTINCT ?item WHERE {
 ```sparql
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 PREFIX wd: <http://www.wikidata.org/entity/>
-PREFIX wikibase: <http://wikiba.se/ontology#>
 SELECT DISTINCT ?item WHERE {
   { ?item wdt:P31 wd:Q41298 . }
   UNION
@@ -52,5 +51,41 @@ SELECT DISTINCT ?item WHERE {
   { ?item wdt:P31 wd:Q5633421 . }
   UNION
   { ?item wdt:P31 wd:Q1143604 . }
+}
+```
+
+## Sponsor
+
+```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q157031 . }
+  UNION
+  { ?item wdt:P31 wd:Q10498148 . }
+}
+```
+
+## Publisher
+
+```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q479716 . }
+  UNION
+  { ?item wdt:P31 wd:Q2085381 . }
+  UNION
+  { ?item wdt:P31 wd:Q1320047 . }
+}
+```
+
+## Protein
+
+```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q8054 . }
 }
 ```
