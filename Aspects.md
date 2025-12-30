@@ -228,6 +228,11 @@ SELECT DISTINCT ?item WHERE {
 ## Chemical element
 
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q11344 . }
+}
 ```
 
 ## Chemical class
@@ -243,26 +248,60 @@ SELECT DISTINCT ?item WHERE {
 ## Pathway
 
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q2996394 . } UNION
+  { ?item wdt:P31 wd:Q4915012 . }
+}
 ```
 
 ## Taxon
 
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q16521 . }
+}
 ```
 
 ## Dataset
 
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q1172284 . }
+}
 ```
 
 ## Event (2nd time)
 
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q46855 . } UNION
+  { ?item wdt:P31 wd:Q625994 . } UNION
+  { ?item wdt:P31 wd:Q2020153 . } UNION
+  { ?item wdt:P31 wd:Q40444998 . }
+}
 ```
 
 ## Software
 
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q341 . } UNION
+  { ?item wdt:P31 wd:Q7397 . } UNION
+  { ?item wdt:P31 wd:Q1639024 . } UNION
+  { ?item wdt:P31 wd:Q21127166 . } UNION
+  { ?item wdt:P31 wd:Q21129801 . } UNION
+  { ?item wdt:P31 wd:Q24529812 . }
+}
 ```
 
 ## Use
