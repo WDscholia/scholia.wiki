@@ -3,6 +3,8 @@ The `views.py` script has a `classes_to_aspect()` method that will suggest the d
 
 The below lists can be extended by limiting them to a minimal number of wiki sitelinks by adding ```?item wikibase:sitelinks ?sitelinks .```.
 
+Content on this page is available under the terms of the [CC0 1.0 Universal Public Domain Dedication (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/).
+
 # Default aspects for items
 
 The following SPARQL queries can be used to get a list of Wikidata items where we have a fair chance that that
