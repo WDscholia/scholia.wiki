@@ -268,21 +268,42 @@ SELECT DISTINCT ?item WHERE {
 ## Use
 
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q22811662 . }
+}
 ```
 
 ## Complex
 
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q420927 . } UNION
+  { ?item wdt:P31 wd:Q22325163 . }
+}
 ```
 
 ## Podcast
 
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q24634210 . }
+}
 ```
 
 ## Podcast season
 
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q69154911 . }
+}
 ```
 
 ## Podcast episode
