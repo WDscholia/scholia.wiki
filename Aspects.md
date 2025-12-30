@@ -212,17 +212,47 @@ SELECT DISTINCT ?item WHERE {
 
 ## Event
 
+(See also a second query below; also in `views.py`)
+
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q1543677 . } UNION
+  { ?item wdt:P31 wd:Q1656682 . } UNION
+  { ?item wdt:P31 wd:Q27968055 . } UNION
+  { ?item wdt:P31 wd:Q52260246 . } UNION
+  { ?item wdt:P31 wd:Q98381855 . } UNION
+  { ?item wdt:P31 wd:Q98381912 . } UNION
+  { ?item wdt:P31 wd:Q112748789 . }
+}
 ```
 
 ## Disease
 
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q12136 . } UNION
+  { ?item wdt:P31 wd:Q389735 . } UNION
+  { ?item wdt:P31 wd:Q18965518 . }
+}
 ```
 
 ## Chemical
 
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q11173 . } UNION
+  { ?item wdt:P31 wd:Q36496 . } UNION
+  { ?item wdt:P31 wd:Q79529 . } UNION
+  { ?item wdt:P31 wd:Q407595 . } UNION
+  { ?item wdt:P31 wd:Q2393187 . } UNION
+  { ?item wdt:P31 wd:Q113145171 . }
+}
 ```
 
 ## Chemical element
@@ -238,11 +268,49 @@ SELECT DISTINCT ?item WHERE {
 ## Chemical class
 
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q15711994 . } UNION
+  { ?item wdt:P31 wd:Q17339814 . } UNION
+  { ?item wdt:P31 wd:Q47154513 . } UNION
+  { ?item wdt:P31 wd:Q55499636 . } UNION
+  { ?item wdt:P31 wd:Q55640599 . } UNION
+  { ?item wdt:P31 wd:Q55662456 . } UNION
+  { ?item wdt:P31 wd:Q55662548 . } UNION
+  { ?item wdt:P31 wd:Q55662747 . } UNION
+  { ?item wdt:P31 wd:Q55663030 . } UNION
+  { ?item wdt:P31 wd:Q56256086 . } UNION
+  { ?item wdt:P31 wd:Q56256173 . } UNION
+  { ?item wdt:P31 wd:Q59199015 . }
+}
 ```
 
 ## Ontology
 
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q324254 . } UNION
+  { ?item wdt:P31 wd:Q1437388 . } UNION
+  { ?item wdt:P31 wd:Q1925081 . } UNION
+  { ?item wdt:P31 wd:Q3882785 . } UNION
+  { ?item wdt:P31 wd:Q6546616 . } UNION
+  { ?item wdt:P31 wd:Q6822257 . } UNION
+  { ?item wdt:P31 wd:Q7247296 . } UNION
+  { ?item wdt:P31 wd:Q7554009 . } UNION
+  { ?item wdt:P31 wd:Q7977959 . } UNION
+  { ?item wdt:P31 wd:Q56316737 . } UNION
+  { ?item wdt:P31 wd:Q56316739 . } UNION
+  { ?item wdt:P31 wd:Q56316745 . } UNION
+  { ?item wdt:P31 wd:Q62210692 . } UNION
+  { ?item wdt:P31 wd:Q81314568 . } UNION
+  { ?item wdt:P31 wd:Q96626931 . } UNION
+  { ?item wdt:P31 wd:Q105846678 . } UNION
+  { ?item wdt:P31 wd:Q113006088 . } UNION
+  { ?item wdt:P31 wd:Q113006099 . }
+}
 ```
 
 ## Pathway
