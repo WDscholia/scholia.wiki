@@ -205,32 +205,102 @@ SELECT DISTINCT ?item WHERE {
 }
 ```
 
-## 
+## Event series
 
 ```sparql
 ```
 
-## 
+## Event
 
 ```sparql
 ```
 
-## 
+## Disease
 
 ```sparql
 ```
 
-## 
+## Chemical
 
 ```sparql
 ```
 
-## 
+## Chemical element
 
 ```sparql
 ```
 
-## 
+## Chemical class
 
 ```sparql
+```
+
+## Ontology
+
+```sparql
+```
+
+## Pathway
+
+```sparql
+```
+
+## Taxon
+
+```sparql
+```
+
+## Dataset
+
+```sparql
+```
+
+## Event (2nd time)
+
+```sparql
+```
+
+## Software
+
+```sparql
+```
+
+## Use
+
+```sparql
+```
+
+## Complex
+
+```sparql
+```
+
+## Podcast
+
+```sparql
+```
+
+## Podcast season
+
+```sparql
+```
+
+## Podcast episode
+
+```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q61855877 . }
+}
+```
+
+## Wikiproject
+
+```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q16695773 . }
+}
 ```
