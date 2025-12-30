@@ -153,18 +153,56 @@ SELECT DISTINCT ?item WHERE {
   { ?item wdt:P31 wd:Q58632367 . } UNION
   { ?item wdt:P31 wd:Q64548048 . } UNION
   { ?item wdt:P31 wd:Q110716513 . }
-
 }
 ```
 
-## 
+## Award
 
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q7191 . } UNION
+  { ?item wdt:P31 wd:Q193622 . } UNION
+  { ?item wdt:P31 wd:Q230788 . } UNION
+  { ?item wdt:P31 wd:Q378427 . } UNION
+  { ?item wdt:P31 wd:Q618779 . } UNION
+  { ?item wdt:P31 wd:Q1364556 . } UNION
+  { ?item wdt:P31 wd:Q1407225 . } UNION
+  { ?item wdt:P31 wd:Q1709894 . } UNION
+  { ?item wdt:P31 wd:Q1792571 . } UNION
+  { ?item wdt:P31 wd:Q1829324 . } UNION
+  { ?item wdt:P31 wd:Q4220917 . } UNION
+  { ?item wdt:P31 wd:Q11448906 . } UNION
+  { ?item wdt:P31 wd:Q15383322 . }
+}
 ```
 
-## 
+## Organization
 
 ```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P31 wd:Q3918 . } UNION
+  { ?item wdt:P31 wd:Q31855 . } UNION
+  { ?item wdt:P31 wd:Q38723 . } UNION
+  { ?item wdt:P31 wd:Q162633 . } UNION
+  { ?item wdt:P31 wd:Q414147 . } UNION
+  { ?item wdt:P31 wd:Q484652 . } UNION
+  { ?item wdt:P31 wd:Q748019 . } UNION
+  { ?item wdt:P31 wd:Q875538 . } UNION
+  { ?item wdt:P31 wd:Q902104 . } UNION
+  { ?item wdt:P31 wd:Q955824 . } UNION
+  { ?item wdt:P31 wd:Q1371037 . } UNION
+  { ?item wdt:P31 wd:Q2467461 . } UNION
+  { ?item wdt:P31 wd:Q3354859 . } UNION
+  { ?item wdt:P31 wd:Q4358176 . } UNION
+  { ?item wdt:P31 wd:Q7315155 . } UNION
+  { ?item wdt:P31 wd:Q15936437 . } UNION
+  { ?item wdt:P31 wd:Q23002054 . } UNION
+  { ?item wdt:P31 wd:Q29300714 . }
+}
 ```
 
 ## 
