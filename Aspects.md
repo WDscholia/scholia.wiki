@@ -5,6 +5,11 @@ The below lists can be extended by limiting them to a minimal number of wiki sit
 
 Content on this page is available under the terms of the [CC0 1.0 Universal Public Domain Dedication (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/).
 
+# Random elements for aspects
+
+The next section has SPARQL queries to list items that can be expected to be opened in Scholia by the respective aspects.
+To get `N` random items instead, add `ORDER BY RAND() LIMIT N`.
+
 # Default aspects for items
 
 The following SPARQL queries can be used to get a list of Wikidata items where we have a fair chance that that
