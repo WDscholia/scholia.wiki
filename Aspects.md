@@ -447,3 +447,13 @@ SELECT DISTINCT ?item WHERE {
   { ?item wdt:P31 wd:Q16695773 . }
 }
 ```
+
+## CiTO citation intention
+
+```sparql
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT ?intention WHERE {
+  ?intention wdt:P31 wd:Q96471816 .
+}
+```
